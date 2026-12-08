@@ -158,6 +158,8 @@
 
 ### Fixes
 
+- fix(webos): support Chromium 79 and safe hero spacing
+- fix(style): adjust spacing for meta elements in featured.css
 - fix(hero): keep overlap layout stable with adaptive content
 - fix(hero): preserve logos and align layout tests
 - fix(hero): prioritize logos and align webOS tests
@@ -185,8 +187,6 @@
 - fix(carousel): restrict hero hitbox to active slide
 - fix(trailers): make source priority own remote fallback
 - fix(trailers): honor start-muted setting on iOS
-- fix(webos): support Chromium 79 and safe hero spacing
-- fix(style): adjust spacing for meta elements in featured.css
 
 ## v12.3.0.0 - 2026-09-14
 
